@@ -1,0 +1,16 @@
+﻿@import "tailwindcss";
+
+:root {
+  --primary: #f5a623;
+  --primary-dark: #e0951a;
+  --bg-dark: #0f0f23;
+  --text-light: #f8f9fa;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #0f0f23;
+  color: #f8f9fa;
+}
